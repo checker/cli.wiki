@@ -3,7 +3,7 @@ Version `1.4-1.6+` is only compatible with Python 3+
 Verion `1.0-1.3` is compatible with Python 2 & 3
 
 ### Pre-Requisites
-Please be sure to the appropriate Python 3 [installer](https://www.python.org/downloads/) before preceding with the installation.
+Please be sure to run the appropriate Python 3 [installer](https://www.python.org/downloads/) before preceding with the installation.
 
 On the following screen of the installer, be sure the checkbox next to `Add Python to environment variables` is **checked** like so...
 ![screenshot](https://d.pr/i/JNFcQT+)
