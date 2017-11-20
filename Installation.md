@@ -26,7 +26,7 @@ On the following screen of the installer, be sure the checkbox next to `Add Pyth
 cd path
 ```
 
-_Note: Do not type the actual word `path`. Instead, type the direct path to the username checker folder you downloaded._
+_Note:_ Do not type the actual word `path`. Instead, type the direct path to the username checker folder you downloaded.
 
 6. Run the script via command line using the following command
 
