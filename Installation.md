@@ -1,6 +1,7 @@
 ### Comptability
-Version `1.4-1.6+` is only compatible with Python 3+
-Version `1.0-1.8` is compatible with Python 2 & 3
+Version `1.4-1.8+` is only compatible with Python 3+
+
+Version `1.0-1.3` is compatible with Python 2 & 3
 
 ### Pre-Requisites
 Please be sure to run the appropriate Python 3 [installer](https://www.python.org/downloads/) before preceding with the installation.
