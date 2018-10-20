@@ -1,5 +1,5 @@
 ### Comptability
-Version `1.4-1.8+` is only compatible with Python 3+
+Version `1.4-1.9+` is only compatible with Python 3+
 
 Version `1.0-1.3` is compatible with Python 2 & 3
 
@@ -16,7 +16,7 @@ On the following screen of the installer, be sure the checkbox next to `Add Pyth
 2. Install the dependencies using the following command inside Command Prompt (Windows) or Terminal (Mac). If you use `Python.exe`, it will **not** work.
 
     ```
-    pip install configparser requests bs4
+    python -m pip install configparser requests bs4
     ```
 
 4. Edit the `config.ini` inside your favorite text editor. I have put lots of comments to explain what each option does.
@@ -34,3 +34,5 @@ _Note:_ Do not type the actual word `path`. Instead, type the direct path to the
     ```
     python OGCheckr.py
     ```
+
+If you still need help, please join the [CrocBuzz Studios Discord community](https://discord.gg/hpbQayV) for free support :)
