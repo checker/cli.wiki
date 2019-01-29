@@ -16,7 +16,7 @@ On the following screen of the installer, be sure the checkbox next to `Add Pyth
 2. Install the dependencies using the following command inside Command Prompt (Windows) or Terminal (Mac). If you use `Python.exe`, it will **not** work.
 
     ```
-    python -m pip install configparser requests bs4
+    python -m pip install -r requirements.txt
     ```
 
 4. Edit the `config.ini` inside your favorite text editor. I have put lots of comments to explain what each option does.
@@ -27,12 +27,17 @@ On the following screen of the installer, be sure the checkbox next to `Add Pyth
 cd path
 ```
 
-_Note:_ Do not type the actual word `path`. Instead, type the direct path to the username checker folder you downloaded.
+_Note:_ Do not type the actual word `path`. Instead, type the direct path to the username checker folder you downloaded and extracted.
 
 6. Run the script via command line using the following command
 
     ```
-    python OGCheckr.py
+    python og.py
     ```
+If it says the file cannot be found, you are using an outdated version of this program. Either change the command as follows or download the latest version.
+
+```
+python OGCheckr.py
+```
 
 If you still need help, please join the [CrocBuzz Studios Discord community](https://discord.gg/hpbQayV) for free support :)
