@@ -1,5 +1,5 @@
 ### Comptability
-Version `1.4-1.9+` is only compatible with Python 3+
+Version `1.4-1.9+` is only compatible with Python 3.6 or 3.7
 
 Version `1.0-1.3` is compatible with Python 2 & 3
 
@@ -40,4 +40,4 @@ If it says the file cannot be found, you are using an outdated version of this p
 python OGCheckr.py
 ```
 
-If you still need help, please join the [CrocBuzz Studios Discord community](https://discord.gg/hpbQayV) for free support :)
+If you still need help, please join the [Domaincord Discord community](https://domaincord.com/discord) for free support :)
